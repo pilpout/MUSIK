@@ -1,0 +1,18 @@
+[
+  {
+    "name": "FIP",
+    "url": "http://icecast.radiofrance.fr/fip-midfi.mp3"
+  },
+  {
+    "name": "France Inter",
+    "url": "http://icecast.radiofrance.fr/franceinter-midfi.mp3"
+  },
+  {
+    "name": "Radio Nova",
+    "url": "http://novazz.ice.infomaniak.ch/novazz-128.mp3"
+  },
+  {
+    "name": "TSF Jazz",
+    "url": "http://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3"
+  }
+]

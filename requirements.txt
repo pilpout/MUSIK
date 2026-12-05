@@ -1,0 +1,4 @@
+soco>=0.30
+fastapi>=0.110
+uvicorn>=0.29
+yt-dlp>=2024.4.9
